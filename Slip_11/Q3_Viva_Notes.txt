@@ -1,0 +1,3 @@
+Slip 11 - Viva Notes
+- Q1 (Polynomial Regression (Boston)): Know the algorithm type (Supervised/Unsupervised/Deep Learning), key library/class, and evaluation metric.
+- Q2 (Decision Tree (Banknote)): Know preprocessing steps (null removal, encoding, scaling, train-test split) and why they are needed.

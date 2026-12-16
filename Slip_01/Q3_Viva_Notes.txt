@@ -1,0 +1,3 @@
+Slip 01 - Viva Notes
+- Q1 (Apriori (groceries.csv)): Know the algorithm type (Supervised/Unsupervised/Deep Learning), key library/class, and evaluation metric.
+- Q2 (Iris Scatter Plot): Know preprocessing steps (null removal, encoding, scaling, train-test split) and why they are needed.

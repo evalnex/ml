@@ -1,0 +1,3 @@
+Slip 05 - Viva Notes
+- Q1 (Multiple Linear Regression (FuelConsumption)): Know the algorithm type (Supervised/Unsupervised/Deep Learning), key library/class, and evaluation metric.
+- Q2 (KNN (Iris)): Know preprocessing steps (null removal, encoding, scaling, train-test split) and why they are needed.

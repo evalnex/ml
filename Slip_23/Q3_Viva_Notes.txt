@@ -1,0 +1,3 @@
+Slip 23 - Viva Notes
+- Q1 (Simple vs Polynomial LR (Salary_positions.csv)): Know the algorithm type (Supervised/Unsupervised/Deep Learning), key library/class, and evaluation metric.
+- Q2 (Find & Remove Null Values): Know preprocessing steps (null removal, encoding, scaling, train-test split) and why they are needed.

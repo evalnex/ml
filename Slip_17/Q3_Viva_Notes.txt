@@ -1,0 +1,3 @@
+Slip 17 - Viva Notes
+- Q1 (Ensemble ML (Pima Diabetes)): Know the algorithm type (Supervised/Unsupervised/Deep Learning), key library/class, and evaluation metric.
+- Q2 (Multiple Linear Regression (House Price)): Know preprocessing steps (null removal, encoding, scaling, train-test split) and why they are needed.

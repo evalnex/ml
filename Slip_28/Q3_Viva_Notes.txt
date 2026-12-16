@@ -1,0 +1,3 @@
+Slip 28 - Viva Notes
+- Q1 (Multinomial Naive Bayes (20 Newsgroups)): Know the algorithm type (Supervised/Unsupervised/Deep Learning), key library/class, and evaluation metric.
+- Q2 (SVM (Iris All Kernels)): Know preprocessing steps (null removal, encoding, scaling, train-test split) and why they are needed.

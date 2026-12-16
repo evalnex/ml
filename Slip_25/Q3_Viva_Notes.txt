@@ -1,0 +1,3 @@
+Slip 25 - Viva Notes
+- Q1 (Polynomial Regression (House Price)): Know the algorithm type (Supervised/Unsupervised/Deep Learning), key library/class, and evaluation metric.
+- Q2 (Two-Layer NN (ReLU + Sigmoid)): Know preprocessing steps (null removal, encoding, scaling, train-test split) and why they are needed.

@@ -1,0 +1,3 @@
+Slip 07 - Viva Notes
+- Q1 (Simple Linear Regression (Salary_positions.csv)): Know the algorithm type (Supervised/Unsupervised/Deep Learning), key library/class, and evaluation metric.
+- Q2 (Naive Bayes (Weather)): Know preprocessing steps (null removal, encoding, scaling, train-test split) and why they are needed.

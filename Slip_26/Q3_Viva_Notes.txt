@@ -1,0 +1,3 @@
+Slip 26 - Viva Notes
+- Q1 (KNN (Diabetes Optimal K)): Know the algorithm type (Supervised/Unsupervised/Deep Learning), key library/class, and evaluation metric.
+- Q2 (Apriori (groceries.csv)): Know preprocessing steps (null removal, encoding, scaling, train-test split) and why they are needed.

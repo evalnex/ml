@@ -1,0 +1,3 @@
+Slip 13 - Viva Notes
+- Q1 (RNN (Google Stock Price)): Know the algorithm type (Supervised/Unsupervised/Deep Learning), key library/class, and evaluation metric.
+- Q2 (Simple Linear Regression (House Price)): Know preprocessing steps (null removal, encoding, scaling, train-test split) and why they are needed.
