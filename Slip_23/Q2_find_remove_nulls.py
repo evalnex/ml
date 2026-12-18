@@ -1,3 +1,4 @@
+# Q2_find_remove_nulls.py - Machine Learning Practical Solution
 import numpy as np
 import pandas as pd
 

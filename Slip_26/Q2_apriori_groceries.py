@@ -1,3 +1,4 @@
+# Q2_apriori_groceries.py - Machine Learning Practical Solution
 import pandas as pd
 from mlxtend.preprocessing import TransactionEncoder
 from mlxtend.frequent_patterns import apriori, association_rules
